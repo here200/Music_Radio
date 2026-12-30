@@ -6,3 +6,9 @@
 /**/*.aac
 /**/*.flac
 /**/*.og[ag]
+/**/*.tak
+
+# image
+/**/*.png
+/**/*.jpg
+/**/*.jpeg
